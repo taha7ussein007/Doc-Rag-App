@@ -9,3 +9,5 @@ class ResponseSignal(Enum):
     FILE_SIZE_EXCEEDED = "File Size Exceeded limits !"
     FILE_UPLOAD_SUCCESS = "File Upload Success"
     FILE_UPLOAD_FAILED = "File Upload Failed"
+    PROCESSING_SUCCESS = "File Processing Success"
+    PROCESSING_FAILED = "File Processing Failed"
