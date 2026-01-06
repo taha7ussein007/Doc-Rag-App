@@ -31,7 +31,7 @@ async def upload_data(project_id: str, file: UploadFile,
         )
     
     project_dir_path = ProjectController().get_project_path(project_id=project_id)
-    file_path, file_id = data_controller.generate_unique_filename(
+    file_path, file_id = data_controller.generate_unique_path(
             original_filename=file.filename,
             project_id=project_id
     )
